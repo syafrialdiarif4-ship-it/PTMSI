@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <title>PTMSI Sumatera Barat - Persatuan Tenis Meja</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">P</div>
+        <div class="logo-text">
+          <h1>PTMSI</h1>
+          <p>Sumatera Barat</p>
+        </div>
+      </a>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link active">Beranda</a>
+        <a href="profil.html" class="nav-link">Profil</a>
+        <a href="atlet-pelatih.html" class="nav-link">Atlet & Pelatih</a>
+        <a href="kejuaraan.html" class="nav-link">Kejuaraan</a>
+        <a href="pembinaan.html" class="nav-link">Pembinaan</a>
+        <a href="klub.html" class="nav-link">Klub</a>
+        <a href="berita.html" class="nav-link">Berita</a>
+        <a href="galeri.html" class="nav-link">Galeri</a>
+        <a href="dokumen.html" class="nav-link">Dokumen</a>
+        <a href="ranking.html" class="nav-link">Ranking</a>
+        <a href="layanan.html" class="nav-link">Layanan</a>
+        <a href="kontak.html" class="nav-link">Kontak</a>
+      </div>
+
+      <button class="btn btn-primary nav-cta">Daftar</button>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+        <svg class="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+        <svg class="close-icon hidden" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="container">
+        <a href="index.html" class="mobile-nav-link active">Beranda</a>
+        <a href="profil.html" class="mobile-nav-link">Profil</a>
+        <a href="atlet-pelatih.html" class="mobile-nav-link">Atlet & Pelatih</a>
+        <a href="kejuaraan.html" class="mobile-nav-link">Kejuaraan</a>
+        <a href="pembinaan.html" class="mobile-nav-link">Pembinaan</a>
+        <a href="klub.html" class="mobile-nav-link">Klub</a>
+        <a href="berita.html" class="mobile-nav-link">Berita</a>
+        <a href="galeri.html" class="mobile-nav-link">Galeri</a>
+        <a href="dokumen.html" class="mobile-nav-link">Dokumen</a>
+        <a href="ranking.html" class="mobile-nav-link">Ranking</a>
+        <a href="layanan.html" class="mobile-nav-link">Layanan</a>
+        <a href="kontak.html" class="mobile-nav-link">Kontak</a>
+        <button class="btn btn-primary mobile-cta">Daftar Sekarang</button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg-pattern">
+        <div class="hero-blob hero-blob-1"></div>
+        <div class="hero-blob hero-blob-2"></div>
+      </div>
+      <div class="hero-floating floating-1"></div>
+      <div class="hero-floating floating-2"></div>
+
+      <div class="container hero-container">
+        <div class="hero-content fade-in-left">
+          <span class="hero-badge">Persatuan Tenis Meja Seluruh Indonesia</span>
+          <h1 class="hero-title">PTMSI<br><span class="hero-highlight">Sumatera Barat</span></h1>
+          <p class="hero-description">Membangun generasi juara tenis meja Sumatera Barat. Bergabunglah bersama kami untuk mengembangkan bakat dan meraih prestasi gemilang.</p>
+          
+          <div class="hero-buttons">
+            <button class="btn btn-hero">
+              Daftar Atlet
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+            <button class="btn btn-hero-outline">Lihat Kejuaraan</button>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <p class="stat-number">500+</p>
+              <p class="stat-label">Atlet Aktif</p>
+            </div>
+            <div class="stat-item">
+              <div class="stat-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                  <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                  <path d="M4 22h16"></path>
+                  <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                  <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                  <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+                </svg>
+              </div>
+              <p class="stat-number">120+</p>
+              <p class="stat-label">Medali Emas</p>
+            </div>
+            <div class="stat-item">
+              <div class="stat-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+              </div>
+              <p class="stat-number">25+</p>
+              <p class="stat-label">Event/Tahun</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual fade-in-right">
+          <div class="hero-card-wrapper">
+            <div class="hero-card-bg"></div>
+            <div class="hero-card">
+              <div class="hero-card-content">
+                <div class="hero-emoji-wrapper">
+                  <span class="hero-emoji">&#127955;</span>
+                </div>
+                <p class="hero-card-title">Kejuaraan Provinsi 2024</p>
+                <p class="hero-card-subtitle">Pendaftaran Dibuka!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-wave">
+        <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+          <path d="M0 120L60 105C120 90 240 60 360 45C480 30 600 30 720 37.5C840 45 960 60 1080 67.5C1200 75 1320 75 1380 75L1440 75V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z" fill="#ffffff"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="announcement-section">
+      <div class="container">
+        <div class="announcement-grid">
+          <div class="announcements-list">
+            <div class="section-header-left">
+              <div class="section-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                  <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                </svg>
+              </div>
+              <h2>Pengumuman Terbaru</h2>
+            </div>
+
+            <div class="announcement-cards">
+              <div class="announcement-card fade-up">
+                <div class="announcement-content">
+                  <div class="announcement-badges">
+                    <span class="badge badge-primary">Kejuaraan</span>
+                    <span class="badge badge-urgent">Penting</span>
+                  </div>
+                  <h3>Pendaftaran Kejuaraan Provinsi 2024 Dibuka</h3>
+                  <div class="announcement-meta">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    10 Desember 2024
+                  </div>
+                </div>
+                <svg class="arrow-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </div>
+
+              <div class="announcement-card fade-up">
+                <div class="announcement-content">
+                  <div class="announcement-badges">
+                    <span class="badge badge-muted">Pelatihan</span>
+                  </div>
+                  <h3>Coaching Clinic bersama Pelatih Nasional</h3>
+                  <div class="announcement-meta">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    15 Desember 2024
+                  </div>
+                </div>
+                <svg class="arrow-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </div>
+
+              <div class="announcement-card fade-up">
+                <div class="announcement-content">
+                  <div class="announcement-badges">
+                    <span class="badge badge-muted">Organisasi</span>
+                  </div>
+                  <h3>Rapat Koordinasi Pengurus Kab/Kota</h3>
+                  <div class="announcement-meta">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    20 Desember 2024
+                  </div>
+                </div>
+                <svg class="arrow-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </div>
+            </div>
+
+            <button class="btn btn-outline">
+              Lihat Semua Pengumuman
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </div>
+
+          <div class="agenda-card fade-in-right">
+            <h3>Agenda Terdekat</h3>
+            <div class="agenda-items">
+              <div class="agenda-item">
+                <p class="agenda-month">Desember 2024</p>
+                <p class="agenda-title">Kejuaraan Provinsi</p>
+                <p class="agenda-location">GOR Haji Agus Salim</p>
+              </div>
+              <div class="agenda-item">
+                <p class="agenda-month">Januari 2025</p>
+                <p class="agenda-title">Open Tournament</p>
+                <p class="agenda-location">Sport Hall Universitas</p>
+              </div>
+              <div class="agenda-item">
+                <p class="agenda-month">Februari 2025</p>
+                <p class="agenda-title">Pelatihan Wasit</p>
+                <p class="agenda-location">Sekretariat PTMSI</p>
+              </div>
+            </div>
+            <button class="btn btn-hero btn-full">Lihat Kalender Lengkap</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-section">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-badge">Layanan Kami</span>
+          <h2>Fasilitas & Layanan PTMSI</h2>
+          <p>Berbagai layanan untuk mendukung pengembangan tenis meja di Sumatera Barat</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card fade-up">
+            <div class="feature-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3>Data Atlet & Pelatih</h3>
+            <p>Database lengkap atlet dan pelatih tenis meja se-Sumatera Barat dengan profil dan prestasi.</p>
+          </div>
+
+          <div class="feature-card fade-up">
+            <div class="feature-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                <path d="M4 22h16"></path>
+                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+              </svg>
+            </div>
+            <h3>Kejuaraan & Event</h3>
+            <p>Informasi kejuaraan, pendaftaran online, dan hasil pertandingan secara real-time.</p>
+          </div>
+
+          <div class="feature-card fade-up">
+            <div class="feature-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <h3>Program Pembinaan</h3>
+            <p>Pemusatan latihan, talent scouting, dan program pembinaan usia dini.</p>
+          </div>
+
+          <div class="feature-card fade-up">
+            <div class="feature-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <polyline points="10 9 9 9 8 9"></polyline>
+              </svg>
+            </div>
+            <h3>Dokumen & Regulasi</h3>
+            <p>AD/ART, peraturan pertandingan ITTF/PTMSI, dan panduan lengkap.</p>
+          </div>
+
+          <div class="feature-card fade-up">
+            <div class="feature-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+            </div>
+            <h3>Ranking & Statistik</h3>
+            <p>Ranking atlet provinsi per kategori dan statistik pertandingan.</p>
+          </div>
+
+          <div class="feature-card fade-up">
+            <div class="feature-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+                <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+              </svg>
+            </div>
+            <h3>Layanan Online</h3>
+            <p>Pendaftaran atlet, klub, dan pengajuan sertifikasi secara online.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="news-section">
+      <div class="container">
+        <div class="section-header-flex fade-up">
+          <div>
+            <span class="section-badge">Berita Terkini</span>
+            <h2>Berita & Informasi</h2>
+          </div>
+          <button class="btn btn-outline">
+            Lihat Semua Berita
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <div class="news-grid">
+          <article class="news-card fade-up">
+            <div class="news-image">
+              <img src="https://images.unsplash.com/photo-1534158914592-062992fbe900?w=400&h=300&fit=crop" alt="Atlet Sumbar Raih 3 Emas">
+              <span class="news-category">Prestasi</span>
+            </div>
+            <div class="news-content">
+              <h3>Atlet Sumbar Raih 3 Emas di Kejurnas</h3>
+              <p>Tim tenis meja Sumatera Barat berhasil membawa pulang 3 medali emas dari Kejuaraan Nasional yang diselenggarakan di Jakarta.</p>
+              <div class="news-meta">
+                <span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                  5 Desember 2024
+                </span>
+                <span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                  Admin PTMSI
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card fade-up">
+            <div class="news-image">
+              <img src="https://images.unsplash.com/photo-1609710228159-0fa9bd7c0827?w=400&h=300&fit=crop" alt="Pusat Latihan Baru">
+              <span class="news-category">Fasilitas</span>
+            </div>
+            <div class="news-content">
+              <h3>Pembukaan Pusat Latihan Baru di Padang</h3>
+              <p>PTMSI Sumbar meresmikan pusat latihan baru yang dilengkapi dengan fasilitas modern untuk pembinaan atlet muda.</p>
+              <div class="news-meta">
+                <span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                  1 Desember 2024
+                </span>
+                <span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                  Humas PTMSI
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card fade-up">
+            <div class="news-image">
+              <img src="https://images.unsplash.com/photo-1526232761682-d26e03ac148e?w=400&h=300&fit=crop" alt="Pelatihan Wasit">
+              <span class="news-category">Pelatihan</span>
+            </div>
+            <div class="news-content">
+              <h3>Pelatihan Wasit Tingkat Provinsi Sukses</h3>
+              <p>Sebanyak 30 peserta mengikuti pelatihan wasit yang diselenggarakan PTMSI Sumbar selama 3 hari.</p>
+              <div class="news-meta">
+                <span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                  28 November 2024
+                </span>
+                <span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                  Bidang Wasit
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="ranking-section">
+      <div class="container">
+        <div class="ranking-grid">
+          <div class="ranking-content fade-in-left">
+            <span class="section-badge section-badge-dark">Ranking Provinsi</span>
+            <h2>Top 5 Atlet Terbaik</h2>
+            <p>Ranking resmi atlet tenis meja Sumatera Barat berdasarkan performa di kejuaraan resmi PTMSI.</p>
+
+            <div class="ranking-stats">
+              <div class="ranking-stat">
+                <div class="ranking-stat-icon accent">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                    <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                    <path d="M4 22h16"></path>
+                    <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                    <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                    <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+                  </svg>
+                </div>
+                <p class="ranking-stat-number">19</p>
+                <p class="ranking-stat-label">Kab/Kota</p>
+              </div>
+              <div class="ranking-stat">
+                <div class="ranking-stat-icon primary">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="8" r="7"></circle>
+                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                  </svg>
+                </div>
+                <p class="ranking-stat-number">500+</p>
+                <p class="ranking-stat-label">Atlet Teregistrasi</p>
+              </div>
+              <div class="ranking-stat">
+                <div class="ranking-stat-icon light">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                    <polyline points="17 6 23 6 23 12"></polyline>
+                  </svg>
+                </div>
+                <p class="ranking-stat-number">85</p>
+                <p class="ranking-stat-label">Klub Aktif</p>
+              </div>
+            </div>
+
+            <button class="btn btn-hero">Lihat Ranking Lengkap</button>
+          </div>
+
+          <div class="ranking-table-wrapper fade-in-right">
+            <h3>Kategori Umum Putra</h3>
+            <div class="ranking-list">
+              <div class="ranking-item top-3">
+                <div class="rank-badge rank-1">1</div>
+                <div class="athlete-info">
+                  <p class="athlete-name">Ahmad Fauzi</p>
+                  <p class="athlete-club">PB Padang Jaya</p>
+                </div>
+                <div class="athlete-points">
+                  <p class="points">2450</p>
+                  <p class="change positive">+2</p>
+                </div>
+              </div>
+
+              <div class="ranking-item top-3">
+                <div class="rank-badge rank-2">2</div>
+                <div class="athlete-info">
+                  <p class="athlete-name">Rina Wulandari</p>
+                  <p class="athlete-club">PTM Bukittinggi</p>
+                </div>
+                <div class="athlete-points">
+                  <p class="points">2380</p>
+                  <p class="change positive">+1</p>
+                </div>
+              </div>
+
+              <div class="ranking-item top-3">
+                <div class="rank-badge rank-3">3</div>
+                <div class="athlete-info">
+                  <p class="athlete-name">Dimas Pratama</p>
+                  <p class="athlete-club">TM Payakumbuh</p>
+                </div>
+                <div class="athlete-points">
+                  <p class="points">2320</p>
+                  <p class="change negative">-1</p>
+                </div>
+              </div>
+
+              <div class="ranking-item">
+                <div class="rank-badge">4</div>
+                <div class="athlete-info">
+                  <p class="athlete-name">Siti Nurhaliza</p>
+                  <p class="athlete-club">PB Padang Jaya</p>
+                </div>
+                <div class="athlete-points">
+                  <p class="points">2280</p>
+                  <p class="change neutral">—</p>
+                </div>
+              </div>
+
+              <div class="ranking-item">
+                <div class="rank-badge">5</div>
+                <div class="athlete-info">
+                  <p class="athlete-name">Rizky Hidayat</p>
+                  <p class="athlete-club">PTM Solok</p>
+                </div>
+                <div class="athlete-points">
+                  <p class="points">2210</p>
+                  <p class="change positive">+3</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section">
+      <div class="container">
+        <div class="section-header-flex fade-up">
+          <div>
+            <span class="section-badge">Dokumentasi</span>
+            <h2>Galeri Kegiatan</h2>
+          </div>
+          <button class="btn btn-outline">
+            Lihat Semua
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item gallery-item-large fade-up">
+            <img src="https://images.unsplash.com/photo-1534158914592-062992fbe900?w=600&h=400&fit=crop" alt="Kejuaraan Provinsi 2024">
+            <div class="gallery-overlay">
+              <h3>Kejuaraan Provinsi 2024</h3>
+            </div>
+          </div>
+
+          <div class="gallery-item fade-up">
+            <img src="https://images.unsplash.com/photo-1609710228159-0fa9bd7c0827?w=600&h=400&fit=crop" alt="Latihan Puslatda">
+            <div class="gallery-overlay">
+              <h3>Latihan Puslatda</h3>
+            </div>
+          </div>
+
+          <div class="gallery-item fade-up">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop" alt="Highlight Final">
+            <div class="gallery-overlay">
+              <h3>Highlight Final</h3>
+            </div>
+            <div class="play-button">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+              </svg>
+            </div>
+          </div>
+
+          <div class="gallery-item fade-up">
+            <img src="https://images.unsplash.com/photo-1526232761682-d26e03ac148e?w=600&h=400&fit=crop" alt="Pembinaan Usia Dini">
+            <div class="gallery-overlay">
+              <h3>Pembinaan Usia Dini</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-badge">Mulai Sekarang</span>
+          <h2>Bergabung Bersama Kami</h2>
+          <p>Jadilah bagian dari keluarga besar tenis meja Sumatera Barat</p>
+        </div>
+
+        <div class="cta-grid">
+          <div class="cta-card fade-up">
+            <div class="cta-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3>Daftar Atlet</h3>
+            <p>Bergabung menjadi atlet resmi PTMSI Sumatera Barat</p>
+            <button class="btn btn-primary">
+              Daftar Sekarang
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </div>
+
+          <div class="cta-card fade-up">
+            <div class="cta-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <polyline points="10 9 9 9 8 9"></polyline>
+              </svg>
+            </div>
+            <h3>Pendaftaran Klub</h3>
+            <p>Daftarkan klub tenis meja Anda untuk bergabung dengan PTMSI</p>
+            <button class="btn btn-primary">
+              Daftar Klub
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </div>
+
+          <div class="cta-card fade-up">
+            <div class="cta-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                <path d="M4 22h16"></path>
+                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+              </svg>
+            </div>
+            <h3>Ikut Kejuaraan</h3>
+            <p>Daftarkan diri untuk mengikuti kejuaraan resmi PTMSI</p>
+            <button class="btn btn-primary">
+              Lihat Kejuaraan
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-logo">
+            <div class="logo-icon">P</div>
+            <div class="logo-text">
+              <h3>PTMSI</h3>
+              <p>Sumatera Barat</p>
+            </div>
+          </div>
+          <p class="footer-description">Persatuan Tenis Meja Seluruh Indonesia Provinsi Sumatera Barat. Mengembangkan dan memajukan olahraga tenis meja di Sumatera Barat.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Menu Cepat</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="atlet-pelatih.html">Atlet & Pelatih</a></li>
+            <li><a href="kejuaraan.html">Kejuaraan</a></li>
+            <li><a href="berita.html">Berita</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Layanan</h4>
+          <ul>
+            <li><a href="#">Pendaftaran Atlet</a></li>
+            <li><a href="#">Pendaftaran Klub</a></li>
+            <li><a href="#">Sertifikasi Pelatih</a></li>
+            <li><a href="#">Lisensi Wasit</a></li>
+            <li><a href="#">Download Formulir</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Hubungi Kami</h4>
+          <div class="contact-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <p>Jl. Olahraga No. 1, Padang, Sumatera Barat 25000</p>
+          </div>
+          <div class="contact-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <p>+62 751 123456</p>
+          </div>
+          <div class="contact-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <p>info@ptmsi-sumbar.or.id</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 PTMSI Sumatera Barat. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Kebijakan Privasi</a>
+          <a href="#">Syarat & Ketentuan</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/app.js"></script>
+</body>
+</html>
